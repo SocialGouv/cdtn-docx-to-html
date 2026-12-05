@@ -11,6 +11,6 @@
     "@socialgouv/cdtn-slugify": "^4.41.0",
     "@socialgouv/cdtn-sources": "^4.42.0",
     "@socialgouv/datafiller-data": "^2.13.0",
-    "mammoth": "^1.4.15"
+    "mammoth": "^1.11.0"
   }
 }
